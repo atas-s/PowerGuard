@@ -1,0 +1,47 @@
+# PowerGuard .gitignore
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*$py.class
+
+# Virtual environment
+venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local configuration files (runtime data)
+config.json
+events.log
+history.csv
+
+# Runtime data (ignore local runtime files)
+config.json
+events.log
+history.csv
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
